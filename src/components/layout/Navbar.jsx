@@ -224,45 +224,49 @@ function Navbar() {
   const closeMenu = () => setIsMenuOpen(false)
 
   return (
-    <header
-      className={`sticky top-0 z-40 transition-all duration-300 ${
-        isScrolled
-          ? 'border-b border-line/70 bg-white/85 shadow-soft backdrop-blur-md'
-          : 'bg-white'
-      }`}
-    >
-      <nav
-        aria-label="Main navigation"
-        className="container-x relative flex h-16 items-center justify-between md:h-20"
+    <>
+      <header
+        className={`sticky top-0 z-40 transition-all duration-300 ${
+          isScrolled
+            ? 'border-b border-line/70 bg-white/85 shadow-soft backdrop-blur-md'
+            : 'bg-white'
+        }`}
       >
-        <Logo />
+        <nav
+          aria-label="Main navigation"
+          className="container-x relative flex h-16 items-center justify-between md:h-20"
+        >
+          <Logo />
 
-        {/* Desktop links */}
-        <ul className="hidden items-center lg:flex">
-          {navLinks.map((item) => (
-            <DesktopNavItem key={item.label} item={item} />
-          ))}
-        </ul>
+          {/* Desktop links */}
+          <ul className="hidden items-center lg:flex">
+            {navLinks.map((item) => (
+              <DesktopNavItem key={item.label} item={item} />
+            ))}
+          </ul>
 
-        <div className="flex items-center gap-2">
-          <Button href="/contact#donate" size="sm" className="hidden sm:inline-flex">
-            Donate Now
-          </Button>
+          <div className="flex items-center gap-2">
+            <Button href="/contact#donate" size="sm" className="hidden sm:inline-flex">
+              Donate Now
+            </Button>
 
-          {/* Hamburger (mobile + tablet) */}
-          <button
-            type="button"
-            onClick={() => setIsMenuOpen(true)}
-            aria-label="Open menu"
-            aria-expanded={isMenuOpen}
-            aria-controls="mobile-menu"
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line transition-colors hover:bg-mint-100 lg:hidden"
-          >
-            <Menu className="h-5 w-5" />
-          </button>
-        </div>
-      </nav>
+            {/* Hamburger (mobile + tablet) */}
+            <button
+              type="button"
+              onClick={() => setIsMenuOpen(true)}
+              aria-label="Open menu"
+              aria-expanded={isMenuOpen}
+              aria-controls="mobile-menu"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line transition-colors hover:bg-mint-100 lg:hidden"
+            >
+              <Menu className="h-5 w-5" />
+            </button>
+          </div>
+        </nav>
+      </header>
 
+      {/* Mobile drawer + backdrop live outside <header>: the header's
+          backdrop-blur would otherwise become their containing block */}
       {/* Mobile drawer backdrop */}
       <div
         onClick={closeMenu}
@@ -309,7 +313,7 @@ function Navbar() {
           </p>
         </div>
       </aside>
-    </header>
+    </>
   )
 }
 
