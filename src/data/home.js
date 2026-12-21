@@ -30,3 +30,31 @@ export const hero = {
     goal: { label: 'Monthly goal', percent: 72 },
   },
 }
+
+/* ---------------- Mission strip ---------------- */
+export const missionPillars = [
+  {
+    icon: 'HeartHandshake',
+    label: 'Our Mission',
+    title: 'Empowering lives, inspiring hope, creating change.',
+    text: 'We work directly with local communities so every rupee reaches the children and families who need it.',
+  },
+  {
+    icon: 'GraduationCap',
+    label: 'Building Futures',
+    title: 'Nurturing potential, fostering growth, making a difference.',
+    text: '320+ schools supported with teachers, books, digital labs and daily mid-day meals.',
+  },
+  {
+    icon: 'Users',
+    label: 'Transforming Communities',
+    title: 'Bridging gaps, uplifting lives, driving impact.',
+    text: 'Clean water, sanitation and skill training that help whole villages become self-reliant.',
+  },
+  {
+    icon: 'Sun',
+    label: 'A Brighter Tomorrow',
+    title: 'Spreading kindness, fuelling dreams, shaping a better world.',
+    text: 'Scholarships and mentoring that turn first-generation learners into tomorrow’s leaders.',
+  },
+]
