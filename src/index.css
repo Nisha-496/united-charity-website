@@ -1,1 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
 @import 'tailwindcss';
+
+/* ------------------------------------------------------------------
+   Design tokens
+   Colours are taken from the brand palette: deep forest green,
+   fresh mint accents and neutral greys for black & white imagery.
+------------------------------------------------------------------- */
+@theme {
+  /* Brand colours */
+  --color-forest-950: #081510;
+  --color-forest-900: #0f2419;
+  --color-forest-800: #173527;
+  --color-forest-700: #214a37;
+
+  --color-mint-50: #f2fbef;
+  --color-mint-100: #e8f8e4;
+  --color-mint-200: #ccf2c4;
+  --color-mint-300: #a8e6a1;
+  --color-mint-400: #86d97e;
+  --color-mint-500: #5fc356;
+
+  --color-ink: #0b0b0b;
+  --color-muted: #6b7280;
+  --color-line: #e5e7eb;
+
+  /* Typography */
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Radius */
+  --radius-card: 1.25rem;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-soft: 0 10px 30px -12px rgb(15 36 25 / 0.18);
+  --shadow-lift: 0 20px 45px -15px rgb(15 36 25 / 0.3);
+
+  /* Motion */
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ------------------------------------------------------------------
+   Base styles
+------------------------------------------------------------------- */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-white font-sans text-ink;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-semibold tracking-tight text-balance;
+  }
+
+  ::selection {
+    @apply bg-mint-300 text-forest-900;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-mint-500;
+  }
+}
+
+/* ------------------------------------------------------------------
+   Shared utilities
+------------------------------------------------------------------- */
+@utility container-x {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+@utility section-y {
+  @apply py-16 md:py-24;
+}
+
+@utility eyebrow {
+  @apply text-xs font-medium tracking-wide text-muted uppercase;
+}
