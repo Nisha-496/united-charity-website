@@ -132,3 +132,38 @@ export const impact = {
     'BrightPath',
   ],
 }
+
+/* ---------------- Campaigns intro ---------------- */
+export const campaignsIntro = {
+  title: 'Our Campaigns',
+  text: 'Choose a cause close to your heart. Every campaign is run by local teams and shares progress updates with donors every month.',
+  cta: { label: 'View All Campaigns', href: '/campaigns' },
+}
+
+/* ---------------- Testimonials ---------------- */
+export const testimonials = [
+  {
+    quote:
+      'I was the first girl in my village to finish Class 12. The United scholarship paid my fees and a mentor helped me prepare for nursing college. Today I work at the same health camp that once treated my mother.',
+    name: 'Priya Sharma',
+    role: 'Scholarship recipient, now a nurse',
+  },
+  {
+    quote:
+      'Before the water project our children walked two hours every day to fetch water. Now they spend that time in school. Attendance in our village school has almost doubled.',
+    name: 'Ramesh Yadav',
+    role: 'Village council member, Rajasthan',
+  },
+  {
+    quote:
+      'I have volunteered with many organisations, but United is the most transparent. Every month I can see exactly what my team’s fundraising paid for — down to the last notebook.',
+    name: 'Ananya Iyer',
+    role: 'Volunteer & monthly donor',
+  },
+  {
+    quote:
+      'The mobile clinic visits our area every two weeks. My son got his vaccinations on time and the nutrition kits helped him gain healthy weight within months.',
+    name: 'Fatima Begum',
+    role: 'Parent, Healthcare Program',
+  },
+]

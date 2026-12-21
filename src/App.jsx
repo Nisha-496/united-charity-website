@@ -14,6 +14,7 @@ function App() {
         <Route index element={<Home />} />
         <Route path="about" element={<About />} />
         <Route path="campaigns" element={<Campaigns />} />
+        <Route path="campaigns/:slug" element={<Campaigns />} />
         <Route path="contact" element={<Contact />} />
         <Route path="blog" element={<Blog />} />
         <Route path="*" element={<NotFound />} />
