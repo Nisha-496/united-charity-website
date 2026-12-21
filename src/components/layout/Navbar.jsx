@@ -282,8 +282,8 @@ function Navbar() {
         aria-label="Mobile navigation"
         aria-hidden={!isMenuOpen}
         inert={!isMenuOpen}
-        className={`fixed inset-y-0 right-0 z-50 flex w-full max-w-sm flex-col bg-white shadow-lift transition-transform duration-500 ease-smooth lg:hidden ${
-          isMenuOpen ? 'translate-x-0' : 'translate-x-full'
+        className={`fixed inset-y-0 right-0 z-50 flex w-full max-w-sm flex-col bg-white transition-[translate,visibility,box-shadow] duration-500 ease-smooth lg:hidden ${
+          isMenuOpen ? 'visible translate-x-0 shadow-lift' : 'invisible translate-x-full'
         }`}
       >
         <div className="flex h-16 items-center justify-between border-b border-line px-5">

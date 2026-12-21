@@ -61,6 +61,10 @@
     @apply font-semibold tracking-tight text-balance;
   }
 
+  p {
+    text-wrap: pretty;
+  }
+
   ::selection {
     @apply bg-mint-300 text-forest-900;
   }

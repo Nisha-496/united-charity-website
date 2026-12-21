@@ -70,7 +70,7 @@ function NewsletterForm() {
 
 function Footer() {
   return (
-    <footer className="bg-forest-900 text-white">
+    <footer className="bg-forest-950 text-white">
       {/* Newsletter / CTA band */}
       <div className="border-b border-white/10">
         <div className="container-x grid items-center gap-8 py-12 md:py-16 lg:grid-cols-2">
@@ -89,9 +89,9 @@ function Footer() {
       </div>
 
       {/* Main footer links */}
-      <div className="container-x grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-12">
+      <div className="container-x grid grid-cols-2 gap-x-6 gap-y-10 py-14 lg:grid-cols-12">
         {/* Brand + about */}
-        <div className="lg:col-span-4">
+        <div className="col-span-2 lg:col-span-4">
           <Logo light />
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/60">
             United is a registered non-profit working since 1997 to give children and
@@ -135,7 +135,7 @@ function Footer() {
         ))}
 
         {/* Contact details */}
-        <div className="lg:col-span-4">
+        <div className="col-span-2 lg:col-span-4">
           <h3 className="text-sm font-semibold text-white">Get in Touch</h3>
           <ul className="mt-4 space-y-4 text-sm text-white/60">
             <li className="flex gap-3">
@@ -167,9 +167,9 @@ function Footer() {
 
       {/* Bottom bar */}
       <div className="border-t border-white/10">
-        <div className="container-x flex flex-col items-center justify-between gap-3 py-6 text-xs text-white/50 md:flex-row">
+        <div className="container-x flex flex-col items-center justify-between gap-3 pt-6 pb-20 text-center text-xs text-white/50 md:flex-row md:pb-6">
           <p>© {CURRENT_YEAR} United Charity Foundation. All rights reserved.</p>
-          <ul className="flex gap-5">
+          <ul className="flex flex-wrap justify-center gap-x-5 gap-y-2">
             <li>
               <a href="#" className="hover:text-white">
                 Privacy Policy
