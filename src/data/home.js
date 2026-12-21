@@ -101,3 +101,34 @@ export const timeline = {
   ],
   cta: { label: 'Join the Movement, and Change the Life', href: '/contact#volunteer' },
 }
+
+/* ---------------- Impact & partners ---------------- */
+export const impact = {
+  stats: [
+    { value: 4, prefix: '$', suffix: 'M+', label: 'Total Donations Raised' },
+    { value: 10, suffix: 'K', label: 'People Helped' },
+    { value: 137, suffix: '*', label: 'Projects Completed' },
+    { value: 312, suffix: '+', label: 'Active Volunteers' },
+  ],
+  footnote: '*Includes 42 projects completed jointly with local partners.',
+  title: 'Boosting Every Child’s Future Opportunities',
+  paragraphs: [
+    'A child who finishes school earns more, stays healthier and raises a healthier family. That is why 70% of everything we raise goes straight into education — teachers’ salaries, learning material, scholarships and safe school buildings.',
+    'The rest funds nutrition, preventive healthcare and community programs that remove the everyday barriers keeping children out of the classroom. Every project is audited yearly and reported publicly.',
+  ],
+  highlights: [
+    '92% of funds go directly to programs',
+    '80G tax-exempt donations',
+    'Audited annually',
+  ],
+  cta: { label: 'Join the Movement', href: '/contact#volunteer' },
+  partnersLabel: 'Supporters and Strategic Mission Partners',
+  partners: [
+    'HopeBridge',
+    'CareWorks',
+    'EduFirst',
+    'GreenRoots',
+    'MediAid',
+    'BrightPath',
+  ],
+}
