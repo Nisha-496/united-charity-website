@@ -246,7 +246,7 @@ function Navbar() {
           </ul>
 
           <div className="flex items-center gap-2">
-            <Button href="/contact#donate" size="sm" className="hidden sm:inline-flex">
+            <Button href="#donate" size="sm" className="hidden sm:inline-flex">
               Donate Now
             </Button>
 
@@ -305,7 +305,7 @@ function Navbar() {
         </ul>
 
         <div className="space-y-3 border-t border-line p-5">
-          <Button href="/contact#donate" size="lg" className="w-full" onClick={closeMenu}>
+          <Button href="#donate" size="lg" className="w-full" onClick={closeMenu}>
             <Heart className="h-4 w-4" /> Donate Now
           </Button>
           <p className="text-center text-xs text-muted">

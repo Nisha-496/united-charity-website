@@ -65,7 +65,7 @@ function CampaignCard({ campaign }) {
             <span className="inline-flex items-center gap-1.5 text-xs text-muted">
               <Users className="h-3.5 w-3.5" /> {campaign.donors.toLocaleString()} donors
             </span>
-            <Button href="#donate" size="sm" variant="mint">
+            <Button href="#donate" campaign={campaign.slug} size="sm" variant="mint">
               Donate
             </Button>
           </div>
