@@ -1,5 +1,6 @@
 import Navbar from './components/layout/Navbar'
 import Container from './components/layout/Container'
+import Footer from './components/layout/Footer'
 
 function App() {
   return (
@@ -16,6 +17,8 @@ function App() {
           </p>
         </Container>
       </main>
+
+      <Footer />
     </>
   )
 }
