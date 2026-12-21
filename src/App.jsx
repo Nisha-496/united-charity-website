@@ -1,25 +1,24 @@
-import Navbar from './components/layout/Navbar'
-import Container from './components/layout/Container'
-import Footer from './components/layout/Footer'
+import { Route, Routes } from 'react-router'
+import RootLayout from './components/layout/RootLayout'
+import Home from './pages/Home'
+import About from './pages/About'
+import Campaigns from './pages/Campaigns'
+import Contact from './pages/Contact'
+import Blog from './pages/Blog'
+import NotFound from './pages/NotFound'
 
 function App() {
   return (
-    <>
-      <Navbar />
-
-      {/* Temporary placeholder until the Home page sections are built */}
-      <main className="section-y">
-        <Container className="text-center">
-          <h1 className="text-4xl md:text-6xl">Dedicated to Change</h1>
-          <p className="mx-auto mt-4 max-w-xl text-muted">
-            Empowering lives, inspiring hope and creating change — one community at a
-            time.
-          </p>
-        </Container>
-      </main>
-
-      <Footer />
-    </>
+    <Routes>
+      <Route element={<RootLayout />}>
+        <Route index element={<Home />} />
+        <Route path="about" element={<About />} />
+        <Route path="campaigns" element={<Campaigns />} />
+        <Route path="contact" element={<Contact />} />
+        <Route path="blog" element={<Blog />} />
+        <Route path="*" element={<NotFound />} />
+      </Route>
+    </Routes>
   )
 }
 

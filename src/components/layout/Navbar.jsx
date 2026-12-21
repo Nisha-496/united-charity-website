@@ -1,8 +1,10 @@
 import { useEffect, useState } from 'react'
+import { NavLink } from 'react-router'
 import { ArrowUpRight, ChevronDown, Heart, Menu, X } from 'lucide-react'
 import { navLinks } from '../../data/navigation'
 import Logo from '../ui/Logo'
 import Button from '../ui/Button'
+import SmartLink from '../ui/SmartLink'
 
 /* ------------------------------------------------------------------
    Desktop: mega menu panel
@@ -16,7 +18,7 @@ function MegaMenu({ mega }) {
           <ul className="space-y-4">
             {col.links.map((link) => (
               <li key={link.label}>
-                <a
+                <SmartLink
                   href={link.href}
                   className="group/link block rounded-xl p-2 -m-2 transition-colors hover:bg-mint-50"
                 >
@@ -27,7 +29,7 @@ function MegaMenu({ mega }) {
                   {link.desc && (
                     <span className="mt-0.5 block text-xs text-muted">{link.desc}</span>
                   )}
-                </a>
+                </SmartLink>
               </li>
             ))}
           </ul>
@@ -35,7 +37,7 @@ function MegaMenu({ mega }) {
       ))}
 
       {/* Featured campaign card */}
-      <a
+      <SmartLink
         href={mega.featured.href}
         className="group/card relative overflow-hidden rounded-card bg-forest-900 text-white"
       >
@@ -52,7 +54,7 @@ function MegaMenu({ mega }) {
           <span className="mt-1 font-semibold">{mega.featured.title}</span>
           <span className="mt-1 text-xs text-white/70">{mega.featured.text}</span>
         </div>
-      </a>
+      </SmartLink>
     </div>
   )
 }
@@ -68,9 +70,15 @@ function DesktopNavItem({ item }) {
   if (!hasMenu) {
     return (
       <li>
-        <a href={item.href} className={linkClasses}>
+        <NavLink
+          to={item.href}
+          end
+          className={({ isActive }) =>
+            `${linkClasses} ${isActive ? 'bg-mint-100 text-ink!' : ''}`
+          }
+        >
           {item.label}
-        </a>
+        </NavLink>
       </li>
     )
   }
@@ -99,12 +107,12 @@ function DesktopNavItem({ item }) {
             <ul>
               {item.children.map((child) => (
                 <li key={child.label}>
-                  <a
+                  <SmartLink
                     href={child.href}
                     className="block rounded-xl px-4 py-2.5 text-sm text-ink/80 transition-colors hover:bg-mint-100 hover:text-ink"
                   >
                     {child.label}
-                  </a>
+                  </SmartLink>
                 </li>
               ))}
             </ul>
@@ -127,13 +135,13 @@ function MobileNavItem({ item, onNavigate }) {
   if (!subLinks) {
     return (
       <li>
-        <a
+        <SmartLink
           href={item.href}
           onClick={onNavigate}
           className="block py-4 text-lg font-medium text-ink"
         >
           {item.label}
-        </a>
+        </SmartLink>
       </li>
     )
   }
@@ -161,13 +169,13 @@ function MobileNavItem({ item, onNavigate }) {
         <ul className="overflow-hidden">
           {subLinks.map((link) => (
             <li key={link.label}>
-              <a
+              <SmartLink
                 href={link.href}
                 onClick={onNavigate}
                 className="block py-2 pl-4 text-sm text-muted hover:text-ink"
               >
                 {link.label}
-              </a>
+              </SmartLink>
             </li>
           ))}
           <li className="h-3" />

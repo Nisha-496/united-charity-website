@@ -1,11 +1,13 @@
+import { Link } from 'react-router'
+
 /**
  * Brand logo — simple "U" mark followed by the wordmark.
  * `light` switches colours for use on dark backgrounds.
  */
 function Logo({ light = false, className = '' }) {
   return (
-    <a
-      href="/"
+    <Link
+      to="/"
       aria-label="United — home"
       className={`inline-flex items-center gap-1.5 text-lg font-semibold tracking-tight ${
         light ? 'text-white' : 'text-ink'
@@ -22,7 +24,7 @@ function Logo({ light = false, className = '' }) {
         />
       </svg>
       United
-    </a>
+    </Link>
   )
 }
 

@@ -3,6 +3,7 @@ import { ArrowRight, CheckCircle2, Clock, Mail, MapPin, Phone } from 'lucide-rea
 import { contactInfo, footerColumns, socialLinks } from '../../data/footer'
 import SocialIcon from '../ui/SocialIcons'
 import Logo from '../ui/Logo'
+import SmartLink from '../ui/SmartLink'
 import Button from '../ui/Button'
 
 const CURRENT_YEAR = new Date().getFullYear()
@@ -121,12 +122,12 @@ function Footer() {
             <ul className="mt-4 space-y-3">
               {col.links.map((link) => (
                 <li key={link.label}>
-                  <a
+                  <SmartLink
                     href={link.href}
                     className="text-sm text-white/60 transition-colors hover:text-mint-300"
                   >
                     {link.label}
-                  </a>
+                  </SmartLink>
                 </li>
               ))}
             </ul>

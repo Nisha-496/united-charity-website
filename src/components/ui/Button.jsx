@@ -1,6 +1,8 @@
+import SmartLink from './SmartLink'
+
 /**
  * Reusable button component.
- * Renders an <a> when `href` is passed, otherwise a <button>.
+ * Renders a link when `href` is passed, otherwise a <button>.
  *
  * Variants:
  *  - primary : solid black pill (main CTAs like "Donate Now")
@@ -36,9 +38,9 @@ function Button({
 
   if (href) {
     return (
-      <a href={href} className={classes} {...props}>
+      <SmartLink href={href} className={classes} {...props}>
         {children}
-      </a>
+      </SmartLink>
     )
   }
 
