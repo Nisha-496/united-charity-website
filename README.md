@@ -1,16 +1,58 @@
-# React + Vite
+# United — Charity Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern, fully responsive multi-page website for **United**, a non-profit organisation
+working to empower lives, inspire hope and create lasting change for children and
+communities.
 
-Currently, two official plugins are available:
+> 🚧 Work in progress — this project is being built over 3 days.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
 
-## React Compiler
+- [React](https://react.dev/) + [Vite](https://vite.dev/)
+- [Tailwind CSS v4](https://tailwindcss.com/)
+- Oxlint + Prettier for code quality
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Pages (planned)
 
-## Expanding the Oxlint configuration
+- **Home** — hero, mission, timeline & history, impact stats, campaigns preview
+- **About** — our story, mission & values, team, achievements
+- **Campaigns** — filterable campaign grid with donation progress
+- **Campaign Detail** — full campaign story and donation call-to-action
+- **Contact** — contact form, office details and donation options
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Project Structure
+
+```
+src/
+├── assets/        # Images and static media
+├── components/
+│   ├── layout/    # Navbar, Footer and page wrappers
+│   └── ui/        # Reusable UI elements (buttons, cards, etc.)
+├── data/          # Static content (navigation, campaigns, team...)
+├── hooks/         # Custom React hooks
+├── pages/         # Route-level page components
+├── App.jsx
+├── index.css      # Tailwind import + design tokens
+└── main.jsx
+```
+
+## Getting Started
+
+```bash
+# install dependencies
+npm install
+
+# start the dev server
+npm run dev
+
+# production build
+npm run build
+
+# lint & format
+npm run lint
+npm run format
+```
+
+## Live Demo
+
+_Coming soon._
