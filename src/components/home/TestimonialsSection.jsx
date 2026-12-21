@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { ChevronLeft, ChevronRight, Quote } from 'lucide-react'
 import { testimonials } from '../../data/home'
 import usePrefersReducedMotion from '../../hooks/usePrefersReducedMotion'
+import Reveal from '../ui/Reveal'
 
 const AUTOPLAY_MS = 6000
 
@@ -37,7 +38,7 @@ function TestimonialsSection() {
       className="scroll-mt-20 bg-forest-900 py-16 text-white md:py-24"
     >
       <div className="container-x grid gap-10 lg:grid-cols-12 lg:items-center">
-        <header className="lg:col-span-4">
+        <Reveal as="header" className="min-w-0 lg:col-span-4">
           <p className="text-xs font-medium tracking-wide text-mint-300 uppercase">
             Success Stories
           </p>
@@ -71,11 +72,12 @@ function TestimonialsSection() {
               {String(index + 1).padStart(2, '0')} / {String(total).padStart(2, '0')}
             </span>
           </div>
-        </header>
+        </Reveal>
 
         {/* Slides */}
-        <div
-          className="relative lg:col-span-8"
+        <Reveal
+          delay={150}
+          className="relative min-w-0 lg:col-span-8"
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
           onFocus={() => setPaused(true)}
@@ -126,7 +128,7 @@ function TestimonialsSection() {
               />
             ))}
           </div>
-        </div>
+        </Reveal>
       </div>
     </section>
   )

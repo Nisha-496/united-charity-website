@@ -3,6 +3,7 @@ import { ArrowRight, Asterisk, Quote } from 'lucide-react'
 import { timeline } from '../../data/home'
 import CurvedMarquee from '../ui/CurvedMarquee'
 import Button from '../ui/Button'
+import Reveal from '../ui/Reveal'
 
 /* ------------------------------------------------------------------
    Asterisk-shaped photo: three rounded bars rotated 0°, 60° and 120°
@@ -185,7 +186,7 @@ function TimelineSection() {
       className="scroll-mt-20 overflow-hidden bg-forest-900 py-16 text-white md:py-24"
     >
       <div className="container-x">
-        <header className="text-center">
+        <Reveal as="header" className="text-center">
           <p className="text-xs text-white/70 md:text-sm">
             {eyebrow.before}{' '}
             <span className="relative inline-block font-medium text-white">
@@ -211,10 +212,14 @@ function TimelineSection() {
           <h2 id="timeline-title" className="mt-4 text-4xl text-white md:text-6xl">
             {timeline.title}
           </h2>
-        </header>
+        </Reveal>
 
-        <TimelineVisual />
-        <Milestones />
+        <Reveal variant="scale" delay={150}>
+          <TimelineVisual />
+        </Reveal>
+        <Reveal>
+          <Milestones />
+        </Reveal>
 
         <div className="mt-12 flex justify-center md:mt-14">
           <Button href={timeline.cta.href} variant="light" className="group">

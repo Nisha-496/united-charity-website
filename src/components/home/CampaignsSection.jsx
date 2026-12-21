@@ -3,6 +3,7 @@ import { campaigns } from '../../data/campaigns'
 import { campaignsIntro } from '../../data/home'
 import SmartLink from '../ui/SmartLink'
 import Button from '../ui/Button'
+import Reveal from '../ui/Reveal'
 
 const formatMoney = (amount) => `$${amount.toLocaleString('en-US')}`
 
@@ -10,7 +11,7 @@ function CampaignCard({ campaign }) {
   const percent = Math.round((campaign.raised / campaign.goal) * 100)
 
   return (
-    <article className="group flex flex-col rounded-card border border-line bg-white p-3 transition-all duration-500 ease-smooth hover:-translate-y-1.5 hover:shadow-lift">
+    <article className="group flex h-full flex-col rounded-card border border-line bg-white p-3 transition-all duration-500 ease-smooth hover:-translate-y-1.5 hover:shadow-lift">
       {/* Title row */}
       <SmartLink
         href={`/campaigns/${campaign.slug}`}
@@ -82,16 +83,18 @@ function CampaignsSection() {
   return (
     <section aria-labelledby="campaigns-title" className="section-y">
       <div className="container-x">
-        <header className="mx-auto max-w-2xl text-center">
+        <Reveal as="header" className="mx-auto max-w-2xl text-center">
           <h2 id="campaigns-title" className="text-4xl md:text-5xl">
             {campaignsIntro.title}
           </h2>
           <p className="mt-4 text-sm text-muted md:text-base">{campaignsIntro.text}</p>
-        </header>
+        </Reveal>
 
         <div className="mt-10 grid gap-5 sm:grid-cols-2 md:mt-14 lg:grid-cols-3">
-          {campaigns.map((campaign) => (
-            <CampaignCard key={campaign.slug} campaign={campaign} />
+          {campaigns.map((campaign, index) => (
+            <Reveal key={campaign.slug} delay={index * 150}>
+              <CampaignCard campaign={campaign} />
+            </Reveal>
           ))}
         </div>
 

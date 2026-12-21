@@ -2,6 +2,7 @@ import { Outlet } from 'react-router'
 import Navbar from './Navbar'
 import Footer from './Footer'
 import ScrollManager from './ScrollManager'
+import ScrollExtras from './ScrollExtras'
 import DonateProvider from '../../context/DonateProvider'
 
 /**
@@ -12,6 +13,7 @@ function RootLayout() {
     <DonateProvider>
       <div className="flex min-h-screen flex-col">
         <ScrollManager />
+        <ScrollExtras />
         <Navbar />
         <main id="main-content" className="flex-1">
           <Outlet />

@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { GraduationCap, HeartHandshake, Sun, Users } from 'lucide-react'
 import { missionPillars } from '../../data/home'
+import Reveal from '../ui/Reveal'
 
 // Map icon names from the data file to actual components
 const iconMap = { HeartHandshake, GraduationCap, Users, Sun }
@@ -24,7 +25,9 @@ function MissionStrip() {
           const isActive = index === active
 
           return (
-            <li
+            <Reveal
+              as="li"
+              delay={index * 120}
               key={pillar.label}
               tabIndex={0}
               onMouseEnter={() => setActive(index)}
@@ -62,7 +65,7 @@ function MissionStrip() {
               >
                 {pillar.text}
               </p>
-            </li>
+            </Reveal>
           )
         })}
       </ul>
