@@ -5,6 +5,8 @@ working to empower lives, inspire hope and create lasting change for children an
 communities.
 
 > 🚧 Work in progress — built over 3 days. Day 1 (Home page) is complete.
+>
+> **Live demo:** https://nisha-496.github.io/united-charity-website/
 
 ## ✨ Features
 
@@ -97,7 +99,9 @@ npm run format
 
 ## 🌐 Live Demo
 
-_Link will be added after deployment._
+🔗 **https://nisha-496.github.io/united-charity-website/**
+
+Deployed automatically to GitHub Pages on every push to `main` (see `.github/workflows/deploy.yml`).
 
 ## 📸 Credits
 
