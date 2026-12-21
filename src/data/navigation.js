@@ -1,38 +1,91 @@
 /**
  * Main site navigation.
- * Items with `children` render as a dropdown; items with `mega`
- * render as a full-width mega menu on desktop.
+ *
+ * - Items with only `href` render as a direct link to a page.
+ * - Items with `children` render as a small dropdown.
+ * - Items with `mega` render as a full-width mega menu on desktop.
+ *
+ * Section links (e.g. "/#mission") point to sections on the Home page.
  */
 export const navLinks = [
+  { label: 'Home', href: '/' },
   {
     label: 'Mega Menu',
     mega: {
       columns: [
         {
-          title: 'Our Work',
+          title: 'Who We Are',
           links: [
-            { label: 'Education Initiatives', href: '/campaigns' },
-            { label: 'Healthcare Programs', href: '/campaigns' },
-            { label: 'Community Projects', href: '/campaigns' },
-            { label: 'Clean Water Access', href: '/campaigns' },
+            {
+              label: 'Our Mission',
+              href: '/#mission',
+              desc: 'Why we exist and what drives us',
+            },
+            {
+              label: 'Our Vision',
+              href: '/about#vision',
+              desc: 'A world where every child can thrive',
+            },
+            {
+              label: 'Our History',
+              href: '/#timeline',
+              desc: 'From one classroom in 1997 to 14 countries',
+            },
+            {
+              label: 'Our Team',
+              href: '/about#team',
+              desc: 'The people behind every project',
+            },
           ],
         },
         {
-          title: 'Get Involved',
+          title: 'Our Programs',
           links: [
-            { label: 'Become a Volunteer', href: '/contact' },
-            { label: 'Fundraise for Us', href: '/contact' },
-            { label: 'Corporate Partnerships', href: '/contact' },
-            { label: 'Monthly Giving', href: '/contact' },
+            {
+              label: 'Education Initiatives',
+              href: '/campaigns',
+              desc: 'Schools, scholarships and learning kits',
+            },
+            {
+              label: 'Healthcare Programs',
+              href: '/campaigns',
+              desc: 'Mobile clinics, vaccines and nutrition',
+            },
+            {
+              label: 'Community Projects',
+              href: '/campaigns',
+              desc: 'Clean water, shelter and livelihoods',
+            },
+            {
+              label: 'Emergency Relief',
+              href: '/campaigns',
+              desc: 'Rapid response when disaster strikes',
+            },
           ],
         },
         {
-          title: 'Organisation',
+          title: 'Our Impact',
           links: [
-            { label: 'Our Story', href: '/about' },
-            { label: 'Leadership Team', href: '/about' },
-            { label: 'Annual Reports', href: '/about' },
-            { label: 'Careers', href: '/contact' },
+            {
+              label: 'Impact in Numbers',
+              href: '/#impact',
+              desc: '$4M+ raised, 10K+ people helped',
+            },
+            {
+              label: 'Success Stories',
+              href: '/#stories',
+              desc: 'Real lives, real change',
+            },
+            {
+              label: 'Our Partners',
+              href: '/#partners',
+              desc: 'Organisations who stand with us',
+            },
+            {
+              label: 'Annual Reports',
+              href: '/about#reports',
+              desc: 'Full transparency on every rupee',
+            },
           ],
         },
       ],
@@ -42,7 +95,7 @@ export const navLinks = [
         text: 'Help us give 5,000 children the books, uniforms and supplies they need.',
         href: '/campaigns',
         image:
-          'https://images.unsplash.com/photo-1497486751825-1233686d5d80?auto=format&fit=crop&w=600&q=70',
+          'https://images.unsplash.com/photo-1542810634-71277d95dcbb?auto=format&fit=crop&w=600&q=70',
       },
     },
   },
@@ -50,9 +103,11 @@ export const navLinks = [
   {
     label: 'Blog',
     children: [
-      { label: 'Latest Stories', href: '/blog' },
-      { label: 'Field Updates', href: '/blog' },
-      { label: 'Press & Media', href: '/blog' },
+      { label: 'Latest Articles', href: '/blog' },
+      { label: 'Education', href: '/blog?category=education' },
+      { label: 'Healthcare', href: '/blog?category=healthcare' },
+      { label: 'Community Stories', href: '/blog?category=community' },
+      { label: 'Volunteer Diaries', href: '/blog?category=volunteers' },
     ],
   },
   { label: 'Campaign', href: '/campaigns' },
@@ -60,9 +115,11 @@ export const navLinks = [
   {
     label: 'Pages',
     children: [
-      { label: 'Campaign Details', href: '/campaigns/education-initiatives' },
-      { label: 'Volunteer', href: '/contact' },
-      { label: 'FAQ', href: '/contact' },
+      { label: 'About Us', href: '/about' },
+      { label: 'Campaigns', href: '/campaigns' },
+      { label: 'Contact Us', href: '/contact' },
+      { label: 'Become a Volunteer', href: '/contact#volunteer' },
+      { label: 'Donate', href: '#donate' },
     ],
   },
 ]

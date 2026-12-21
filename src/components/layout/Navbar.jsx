@@ -13,15 +13,20 @@ function MegaMenu({ mega }) {
       {mega.columns.map((col) => (
         <div key={col.title}>
           <p className="eyebrow mb-4">{col.title}</p>
-          <ul className="space-y-3">
+          <ul className="space-y-4">
             {col.links.map((link) => (
               <li key={link.label}>
                 <a
                   href={link.href}
-                  className="group/link inline-flex items-center gap-1 text-sm text-ink/80 transition-colors hover:text-ink"
+                  className="group/link block rounded-xl p-2 -m-2 transition-colors hover:bg-mint-50"
                 >
-                  {link.label}
-                  <ArrowUpRight className="h-3.5 w-3.5 -translate-x-1 opacity-0 transition-all group-hover/link:translate-x-0 group-hover/link:opacity-100" />
+                  <span className="inline-flex items-center gap-1 text-sm font-medium text-ink">
+                    {link.label}
+                    <ArrowUpRight className="h-3.5 w-3.5 -translate-x-1 opacity-0 transition-all group-hover/link:translate-x-0 group-hover/link:opacity-100" />
+                  </span>
+                  {link.desc && (
+                    <span className="mt-0.5 block text-xs text-muted">{link.desc}</span>
+                  )}
                 </a>
               </li>
             ))}
