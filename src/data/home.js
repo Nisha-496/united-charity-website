@@ -58,3 +58,46 @@ export const missionPillars = [
     text: 'Scholarships and mentoring that turn first-generation learners into tomorrow’s leaders.',
   },
 ]
+
+/* ---------------- Timeline & History ---------------- */
+export const timeline = {
+  eyebrow: {
+    before: 'Making a lasting impact',
+    highlight: 'since 1997',
+    after: 'with every effort.',
+  },
+  title: 'Timeline & History',
+  marquee: 'Let’s Make Change Together.',
+  image: unsplash('1488521787991-ed7bbaae773c', 600),
+  imageAlt: 'A group of smiling children waving at the camera',
+  avatar: unsplash('1594708767771-a7502209ff51', 120),
+  chip: '12,000+ warm meals served to children this year',
+  card: 'Over 25 years of turning compassion into real, measurable action.',
+  milestones: [
+    {
+      year: '1997',
+      title: 'Charity Established with a Vision for Change',
+      text: 'Five volunteers opened a single evening classroom for 40 children in a Delhi community centre.',
+      stat: '40 children enrolled',
+    },
+    {
+      year: '2005',
+      title: 'Expanding Reach and Impact Throughout Time',
+      text: 'Our first mobile health clinic hit the road and programs expanded to 6 states across India.',
+      stat: '6 states reached',
+    },
+    {
+      year: '2014',
+      title: 'Innovative Programs Launched',
+      text: 'Digital learning labs, girls’ scholarship funds and clean water projects brought new kinds of help.',
+      stat: '120 digital labs',
+    },
+    {
+      year: '2024',
+      title: 'Embracing Global Collaboration',
+      text: 'Partnerships with global health and education bodies took our work to 14 countries.',
+      stat: '14 countries today',
+    },
+  ],
+  cta: { label: 'Join the Movement, and Change the Life', href: '/contact#volunteer' },
+}
