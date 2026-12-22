@@ -15,10 +15,10 @@ export const footerColumns = [
   {
     title: 'Our Programs',
     links: [
-      { label: 'Education Initiatives', href: '/campaigns' },
-      { label: 'Healthcare Programs', href: '/campaigns' },
-      { label: 'Community Projects', href: '/campaigns' },
-      { label: 'Emergency Relief', href: '/campaigns' },
+      { label: 'Education Initiatives', href: '/campaigns?category=education' },
+      { label: 'Healthcare Programs', href: '/campaigns?category=healthcare' },
+      { label: 'Community Projects', href: '/campaigns?category=community' },
+      { label: 'Emergency Relief', href: '/campaigns?category=emergency' },
       { label: 'Become a Volunteer', href: '/contact#volunteer' },
     ],
   },

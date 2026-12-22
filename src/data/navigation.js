@@ -43,22 +43,22 @@ export const navLinks = [
           links: [
             {
               label: 'Education Initiatives',
-              href: '/campaigns',
+              href: '/campaigns?category=education',
               desc: 'Schools, scholarships and learning kits',
             },
             {
               label: 'Healthcare Programs',
-              href: '/campaigns',
+              href: '/campaigns?category=healthcare',
               desc: 'Mobile clinics, vaccines and nutrition',
             },
             {
               label: 'Community Projects',
-              href: '/campaigns',
+              href: '/campaigns?category=community',
               desc: 'Clean water, shelter and livelihoods',
             },
             {
               label: 'Emergency Relief',
-              href: '/campaigns',
+              href: '/campaigns?category=emergency',
               desc: 'Rapid response when disaster strikes',
             },
           ],
@@ -93,7 +93,7 @@ export const navLinks = [
         eyebrow: 'Featured campaign',
         title: 'Back to School 2026',
         text: 'Help us give 5,000 children the books, uniforms and supplies they need.',
-        href: '/campaigns',
+        href: '/campaigns/education-initiatives',
         image:
           'https://images.unsplash.com/photo-1542810634-71277d95dcbb?auto=format&fit=crop&w=600&q=70',
       },
@@ -117,6 +117,7 @@ export const navLinks = [
     children: [
       { label: 'About Us', href: '/about' },
       { label: 'Campaigns', href: '/campaigns' },
+      { label: 'Campaign Details', href: '/campaigns/girls-scholarship-fund' },
       { label: 'Contact Us', href: '/contact' },
       { label: 'Become a Volunteer', href: '/contact#volunteer' },
       { label: 'Donate', href: '#donate' },
