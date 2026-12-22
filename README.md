@@ -30,7 +30,7 @@ communities.
 | Page            | Route              | Status                 |
 | --------------- | ------------------ | ---------------------- |
 | Home            | `/`                | ✅ Complete            |
-| About Us        | `/about`           | ⏳ Placeholder — Day 2 |
+| About Us        | `/about`           | ✅ Complete            |
 | Campaigns       | `/campaigns`       | ⏳ Placeholder — Day 2 |
 | Campaign Detail | `/campaigns/:slug` | ⏳ Placeholder — Day 2 |
 | Contact         | `/contact`         | ⏳ Placeholder — Day 2 |
@@ -50,7 +50,7 @@ communities.
 
 **Day 2 — Inner pages**
 
-- [ ] About Us — story, mission & vision, values, team, achievements, annual reports
+- [x] About Us — story, mission & vision, values, team, achievements, annual reports
 - [ ] Campaigns — filterable campaign grid (Education / Healthcare / Community)
 - [ ] Campaign Detail — full campaign story, gallery, updates and donate CTA
 - [ ] Contact — contact form with validation, office info, map, volunteer sign-up and FAQ
