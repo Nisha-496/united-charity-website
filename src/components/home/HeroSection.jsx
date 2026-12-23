@@ -3,6 +3,7 @@ import { hero } from '../../data/home'
 import SmartLink from '../ui/SmartLink'
 import Button from '../ui/Button'
 import Reveal from '../ui/Reveal'
+import { unsplashSrcSet } from '../../utils/image'
 
 /**
  * Home hero: page title, large photo card and a "results" stats card.
@@ -33,7 +34,10 @@ function HeroSection() {
           <article className="group relative h-full min-h-[360px] overflow-hidden rounded-card bg-forest-900 md:min-h-[440px]">
             <img
               src={card.image}
+              srcSet={unsplashSrcSet(card.image)}
+              sizes="(min-width: 1024px) 66vw, 100vw"
               alt={card.imageAlt}
+              decoding="async"
               className="absolute inset-0 h-full w-full object-cover object-[60%_center] grayscale transition-transform duration-[1.2s] ease-smooth group-hover:scale-105"
               fetchPriority="high"
             />

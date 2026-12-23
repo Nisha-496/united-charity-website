@@ -65,7 +65,7 @@ function ImpactSection() {
                 </li>
               ))}
             </ul>
-            <p className="text-xs text-forest-900/50">{impact.footnote}</p>
+            <p className="text-xs text-forest-900/70">{impact.footnote}</p>
           </div>
         </Reveal>
 
@@ -81,7 +81,7 @@ function ImpactSection() {
             {impact.partners.map((name) => (
               <li
                 key={name}
-                className="flex items-center justify-center gap-1.5 text-base font-bold tracking-tight text-ink/50 grayscale transition-all duration-300 hover:scale-105 hover:text-forest-900 md:justify-start"
+                className="flex items-center justify-center gap-1.5 text-base font-bold tracking-tight text-ink/70 grayscale transition-all duration-300 hover:scale-105 hover:text-forest-900 md:justify-start"
               >
                 <Leaf className="h-4 w-4" aria-hidden="true" />
                 {name}

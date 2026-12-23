@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nisha-496.github.io/united-charity-website/sitemap.xml

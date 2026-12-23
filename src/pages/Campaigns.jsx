@@ -7,6 +7,7 @@ import PageHeader from '../components/ui/PageHeader'
 import CampaignCard from '../components/campaigns/CampaignCard'
 import Button from '../components/ui/Button'
 import Reveal from '../components/ui/Reveal'
+import usePageMeta from '../hooks/usePageMeta'
 
 const SORT_OPTIONS = [
   { value: 'featured', label: 'Featured' },
@@ -34,6 +35,12 @@ const totals = {
  * so links from the menu open the right view and can be shared.
  */
 function Campaigns() {
+  usePageMeta({
+    title: 'Our Campaigns',
+    description:
+      'Browse United campaigns in education, healthcare, community and emergency relief, and support the cause that matters to you.',
+  })
+
   const [params, setParams] = useSearchParams()
   const category = params.get('category') ?? 'all'
   // Search text is kept in local state so typing is instant; the URL is

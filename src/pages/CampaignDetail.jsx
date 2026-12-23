@@ -9,6 +9,8 @@ import CampaignCard from '../components/campaigns/CampaignCard'
 import Reveal from '../components/ui/Reveal'
 import Button from '../components/ui/Button'
 import NotFound from './NotFound'
+import { unsplashSrcSet } from '../utils/image'
+import usePageMeta from '../hooks/usePageMeta'
 
 /* Sticky card with progress, quick amounts and share button */
 function DonationCard({ campaign }) {
@@ -96,6 +98,11 @@ function CampaignDetail() {
   const { slug } = useParams()
   const campaign = campaigns.find((c) => c.slug === slug)
 
+  usePageMeta({
+    title: campaign?.title ?? 'Page not found',
+    description: campaign?.summary,
+  })
+
   if (!campaign) return <NotFound />
 
   // Suggest other campaigns, same category first
@@ -119,7 +126,10 @@ function CampaignDetail() {
         <Reveal variant="scale" className="relative overflow-hidden rounded-card">
           <img
             src={campaign.image}
+            srcSet={unsplashSrcSet(campaign.image)}
+            sizes="(min-width: 1280px) 1200px, 100vw"
             alt={campaign.imageAlt}
+            fetchPriority="high"
             className="aspect-[16/9] w-full object-cover grayscale md:aspect-[21/9]"
           />
           <div className="absolute inset-x-0 bottom-0 flex flex-wrap gap-2 bg-gradient-to-t from-black/60 to-transparent p-4 md:p-6">
@@ -229,12 +239,13 @@ function CampaignDetail() {
               From the field
             </h2>
             <div className="mt-5 grid grid-cols-3 gap-3">
-              {campaign.gallery.map((id) => (
+              {campaign.gallery.map((id, index) => (
                 <div key={id} className="group aspect-square overflow-hidden rounded-2xl">
                   <img
                     src={galleryImage(id)}
-                    alt=""
+                    alt={`${campaign.title}, photo ${index + 1}`}
                     loading="lazy"
+                    decoding="async"
                     className="h-full w-full object-cover grayscale transition-all duration-700 ease-smooth group-hover:scale-110 group-hover:grayscale-0"
                   />
                 </div>

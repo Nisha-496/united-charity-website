@@ -4,8 +4,7 @@
  * The first three campaigns are featured on the Home page.
  */
 
-const unsplash = (id, w = 900) =>
-  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=75`
+import { unsplash } from '../utils/image'
 
 export const categories = ['Education', 'Healthcare', 'Community', 'Emergency']
 

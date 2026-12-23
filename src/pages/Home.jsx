@@ -4,11 +4,14 @@ import TimelineSection from '../components/home/TimelineSection'
 import ImpactSection from '../components/home/ImpactSection'
 import CampaignsSection from '../components/home/CampaignsSection'
 import TestimonialsSection from '../components/home/TestimonialsSection'
+import usePageMeta from '../hooks/usePageMeta'
 
 /**
  * Home page — built from individual section components.
  */
 function Home() {
+  usePageMeta()
+
   return (
     <>
       <HeroSection />

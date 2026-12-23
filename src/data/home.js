@@ -3,8 +3,7 @@
  * Keeping copy here makes the components easier to read and update.
  */
 
-const unsplash = (id, w = 1200) =>
-  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=75`
+import { unsplash } from '../utils/image'
 
 /* ---------------- Hero ---------------- */
 export const hero = {
@@ -16,7 +15,7 @@ export const hero = {
     heading: ['Empowering Lives,', 'Inspiring Hope,', 'Creating Change'],
     quote:
       'Every child deserves a safe place to learn, grow and dream — no matter where they are born.',
-    image: unsplash('1504159506876-f8338247a14a'),
+    image: unsplash('1504159506876-f8338247a14a', 1200),
     imageAlt: 'A young boy looking over a wall with a hopeful expression',
     cta: { label: 'Learn More', href: '/about' },
   },

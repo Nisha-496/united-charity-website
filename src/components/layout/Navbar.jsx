@@ -47,6 +47,7 @@ function MegaMenu({ mega }) {
           alt=""
           className="absolute inset-0 h-full w-full object-cover opacity-50 grayscale transition-transform duration-700 ease-smooth group-hover/card:scale-105"
           loading="lazy"
+          decoding="async"
         />
         <div className="relative flex h-full flex-col justify-end p-5">
           <span className="text-[11px] font-medium tracking-wide text-mint-300 uppercase">

@@ -1,6 +1,7 @@
 import { story } from '../../data/about'
 import CountUp from '../ui/CountUp'
 import Reveal from '../ui/Reveal'
+import { unsplashSrcSet } from '../../utils/image'
 
 /**
  * "Our Story" — photo collage on one side, history text and
@@ -17,7 +18,11 @@ function StorySection() {
           <div className="group col-span-2 aspect-[16/9] overflow-hidden rounded-card">
             <img
               src={mainImage.src}
+              srcSet={unsplashSrcSet(mainImage.src)}
+              sizes="(min-width: 1024px) 50vw, 100vw"
               alt={mainImage.alt}
+              loading="lazy"
+              decoding="async"
               className="h-full w-full object-cover grayscale transition-all duration-700 ease-smooth group-hover:scale-105 group-hover:grayscale-0"
             />
           </div>
@@ -30,6 +35,7 @@ function StorySection() {
                 src={image.src}
                 alt={image.alt}
                 loading="lazy"
+                decoding="async"
                 className="h-full w-full object-cover grayscale transition-all duration-700 ease-smooth group-hover:scale-105 group-hover:grayscale-0"
               />
             </div>

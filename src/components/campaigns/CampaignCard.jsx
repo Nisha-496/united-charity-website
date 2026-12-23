@@ -2,6 +2,7 @@ import { ArrowUpRight, Clock, MapPin, Users } from 'lucide-react'
 import { daysLeft, formatMoney, fundingPercent } from '../../utils/campaign'
 import SmartLink from '../ui/SmartLink'
 import Button from '../ui/Button'
+import { unsplashSrcSet } from '../../utils/image'
 
 /**
  * Campaign card used on the Home page and the Campaigns page.
@@ -34,8 +35,11 @@ function CampaignCard({ campaign }) {
       >
         <img
           src={campaign.image}
+          srcSet={unsplashSrcSet(campaign.image)}
+          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
           alt=""
           loading="lazy"
+          decoding="async"
           className="h-full w-full object-cover grayscale transition-all duration-700 ease-smooth group-hover:scale-105 group-hover:grayscale-0"
         />
         <span className="absolute top-3 left-3 rounded-full bg-white/90 px-2.5 py-1 text-[11px] font-medium backdrop-blur">

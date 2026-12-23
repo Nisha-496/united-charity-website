@@ -4,7 +4,7 @@ A modern, fully responsive multi-page website for **United**, a non-profit organ
 working to empower lives, inspire hope and create lasting change for children and
 communities.
 
-> 🚧 Work in progress — built over 3 days. Day 1 (Home) and Day 2 (inner pages) are complete.
+> ✅ Version 1.0.0 — all pages complete, built over 3 days.
 >
 > **Live demo:** https://nisha-496.github.io/united-charity-website/
 
@@ -17,7 +17,9 @@ communities.
 - **Page transitions** — each page fades and slides in on navigation
 - **Scroll animations** — fade / slide reveals with staggering, animated counters, progress bars and a scroll progress indicator
 - **Interactive sections** — hoverable mission pillars, clickable timeline milestones, curved scrolling text ribbons, testimonial slider with autoplay
-- **Accessibility** — keyboard friendly menus, focus trap in the modal, ARIA labels and `prefers-reduced-motion` support
+- **Accessibility** — skip to content link, keyboard friendly menus, focus trap in the modal, ARIA labels, WCAG AA colour contrast and `prefers-reduced-motion` support
+- **SEO** — page titles and descriptions for every page, Open Graph tags for link previews, `robots.txt` and `sitemap.xml`
+- **Performance** — responsive `srcset` images (smaller files on phones), lazy loading below the fold, early connections to font and image servers
 
 ## 🛠 Tech Stack
 
@@ -51,6 +53,11 @@ communities.
 
 ## 🗺 Roadmap
 
+**Day 1 — Home page**
+
+- [x] Project setup, design tokens, navbar, footer and routing
+- [x] Home page sections, Donate Now modal, scroll animations and deployment
+
 **Day 2 — Inner pages**
 
 - [x] About Us — story, mission & vision, values, team, achievements, annual reports
@@ -62,22 +69,26 @@ communities.
 
 - [x] Smooth scrolling library and page transitions
 - [x] Animations and responsive checks on every page
-- [ ] Image optimisation, SEO meta tags and accessibility pass
-- [ ] Final deployment and submission
+- [x] Image optimisation, SEO meta tags and accessibility pass
+- [x] Final deployment and submission
 
 ## 📁 Project Structure
 
 ```
 src/
 ├── components/
+│   ├── about/     # About page sections
+│   ├── campaigns/ # Campaign card
+│   ├── contact/   # Contact form, map, volunteer form, FAQ
 │   ├── donate/    # Donation modal + validation
 │   ├── home/      # Home page sections
 │   ├── layout/    # Navbar, Footer, RootLayout, scroll helpers
 │   └── ui/        # Reusable UI (Button, Reveal, CountUp, SmartLink...)
 ├── context/       # Donate modal context + provider
-├── data/          # Site content (navigation, home, campaigns, footer)
-├── hooks/         # useInView, useDonate, usePrefersReducedMotion
+├── data/          # Site content (navigation, home, about, campaigns, contact, footer)
+├── hooks/         # useInView, useDonate, usePageMeta, usePrefersReducedMotion
 ├── pages/         # Route-level pages
+├── utils/         # Formatting, validation, images and smooth scroll helpers
 ├── App.jsx        # Routes
 ├── index.css      # Tailwind import, design tokens, animations
 └── main.jsx

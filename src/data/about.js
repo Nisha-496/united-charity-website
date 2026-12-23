@@ -2,8 +2,7 @@
  * Static content for the About Us page.
  */
 
-const unsplash = (id, w = 900) =>
-  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=75`
+import { unsplash } from '../utils/image'
 
 /* ---------------- Our story ---------------- */
 export const story = {

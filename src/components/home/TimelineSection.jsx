@@ -80,6 +80,7 @@ function TimelineVisual() {
           alt=""
           className="h-9 w-9 rounded-full object-cover grayscale"
           loading="lazy"
+          decoding="async"
         />
         <p className="max-w-[170px] text-xs leading-snug text-white/80">
           {timeline.chip}
@@ -153,7 +154,7 @@ function Milestones() {
               </span>
               <span
                 className={`mt-2 block text-xs leading-relaxed transition-colors ${
-                  isActive ? 'text-white/70' : 'text-white/40'
+                  isActive ? 'text-white/90' : 'text-white/60'
                 }`}
               >
                 {item.text}

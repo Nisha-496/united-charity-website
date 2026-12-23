@@ -33,7 +33,9 @@ function CountUp({ end, prefix = '', suffix = '', duration = 1800 }) {
   const displayed = reducedMotion ? end : value
 
   return (
-    <span ref={ref} aria-label={`${prefix}${end}${suffix}`}>
+    <span ref={ref}>
+      {/* screen readers get the final number, not every animation step */}
+      <span className="sr-only">{`${prefix}${end.toLocaleString('en-IN')}${suffix}`}</span>
       <span aria-hidden="true">
         {prefix}
         {displayed.toLocaleString('en-IN')}

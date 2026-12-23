@@ -68,7 +68,7 @@ function AchievementsSection() {
                     <p className="text-sm font-semibold">{award.title}</p>
                     <p className="text-xs text-white/50">{award.by}</p>
                   </div>
-                  <span className="text-xs text-white/40 tabular-nums">{award.year}</span>
+                  <span className="text-xs text-white/60 tabular-nums">{award.year}</span>
                 </li>
               ))}
             </ol>
@@ -96,7 +96,7 @@ function AchievementsSection() {
                     <span className="mt-3 text-sm font-semibold">
                       Report {report.year}
                     </span>
-                    <span className="text-xs text-white/40">PDF · {report.size}</span>
+                    <span className="text-xs text-white/60">PDF · {report.size}</span>
                     <span className="mt-3 inline-flex items-center gap-1 text-xs text-mint-300">
                       <Mail className="h-3 w-3" /> Request a copy
                     </span>

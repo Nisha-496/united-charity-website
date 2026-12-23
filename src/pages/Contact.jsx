@@ -6,12 +6,19 @@ import ContactForm from '../components/contact/ContactForm'
 import OfficesMap from '../components/contact/OfficesMap'
 import VolunteerSection from '../components/contact/VolunteerSection'
 import FaqSection from '../components/contact/FaqSection'
+import usePageMeta from '../hooks/usePageMeta'
 
 /**
  * Contact page — ways to reach us, contact form, offices,
  * volunteer sign-up and FAQ.
  */
 function Contact() {
+  usePageMeta({
+    title: 'Contact Us',
+    description:
+      'Get in touch with United, find our offices, sign up as a volunteer or read answers to common questions.',
+  })
+
   return (
     <>
       <PageHeader title="Contact Us" crumb="Contact" />
