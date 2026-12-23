@@ -27,14 +27,14 @@ communities.
 
 ## 📄 Pages
 
-| Page            | Route              | Status                 |
-| --------------- | ------------------ | ---------------------- |
-| Home            | `/`                | ✅ Complete            |
-| About Us        | `/about`           | ✅ Complete            |
-| Campaigns       | `/campaigns`       | ✅ Complete            |
-| Campaign Detail | `/campaigns/:slug` | ✅ Complete            |
-| Contact         | `/contact`         | ⏳ Placeholder — Day 2 |
-| 404             | `*`                | ✅ Complete            |
+| Page            | Route              | Status      |
+| --------------- | ------------------ | ----------- |
+| Home            | `/`                | ✅ Complete |
+| About Us        | `/about`           | ✅ Complete |
+| Campaigns       | `/campaigns`       | ✅ Complete |
+| Campaign Detail | `/campaigns/:slug` | ✅ Complete |
+| Contact         | `/contact`         | ✅ Complete |
+| 404             | `*`                | ✅ Complete |
 
 ### Home page sections
 
@@ -53,7 +53,7 @@ communities.
 - [x] About Us — story, mission & vision, values, team, achievements, annual reports
 - [x] Campaigns — filterable campaign grid with search and sorting (Education / Healthcare / Community / Emergency)
 - [x] Campaign Detail — full campaign story, gallery, updates and donate CTA
-- [ ] Contact — contact form with validation, office info, map, volunteer sign-up and FAQ
+- [x] Contact — contact form with validation, office info, map, volunteer sign-up and FAQ
 
 **Day 3 — Polish & delivery**
 

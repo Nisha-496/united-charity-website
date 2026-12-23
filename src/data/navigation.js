@@ -120,6 +120,7 @@ export const navLinks = [
       { label: 'Campaign Details', href: '/campaigns/girls-scholarship-fund' },
       { label: 'Contact Us', href: '/contact' },
       { label: 'Become a Volunteer', href: '/contact#volunteer' },
+      { label: 'FAQ', href: '/contact#faq' },
       { label: 'Donate', href: '#donate' },
     ],
   },
