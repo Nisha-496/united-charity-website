@@ -4,6 +4,7 @@ import useDonate from '../../hooks/useDonate'
 import { campaigns } from '../../data/campaigns'
 import { validateDonation } from './validateDonation'
 import Button from '../ui/Button'
+import { setScrollLocked } from '../../utils/smoothScroll'
 
 const PRESET_AMOUNTS = [25, 50, 100, 250]
 
@@ -79,7 +80,7 @@ function DonateModal() {
     if (!isOpen) return
 
     const previousFocus = document.activeElement
-    document.body.style.overflow = 'hidden'
+    setScrollLocked(true)
     const focusTimer = setTimeout(() => firstFieldRef.current?.focus(), 50)
 
     const handleKey = (e) => {
@@ -105,7 +106,7 @@ function DonateModal() {
     window.addEventListener('keydown', handleKey)
     return () => {
       clearTimeout(focusTimer)
-      document.body.style.overflow = ''
+      setScrollLocked(false)
       window.removeEventListener('keydown', handleKey)
       previousFocus?.focus?.()
     }

@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import { useLocation } from 'react-router'
+import { scrollToTarget } from '../../utils/smoothScroll'
 
 /**
  * Handles scroll position on navigation:
@@ -14,15 +15,27 @@ function ScrollManager() {
     document.activeElement?.blur?.()
 
     if (!hash) {
-      window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
+      scrollToTarget(0, { immediate: true })
       return
     }
 
-    // Wait a frame so the target section exists in the DOM
-    const frame = requestAnimationFrame(() => {
-      document.querySelector(hash)?.scrollIntoView({ behavior: 'smooth' })
+    let cancelled = false
+
+    // Wait a frame so the target section exists in the DOM, then let the
+    // page enter animation finish, otherwise its offset skews the position
+    const frame = requestAnimationFrame(async () => {
+      const page = document.querySelector('.page-enter')
+      const animations = page?.getAnimations?.() ?? []
+      await Promise.allSettled(animations.map((a) => a.finished))
+
+      const target = document.querySelector(hash)
+      if (target && !cancelled) scrollToTarget(target)
     })
-    return () => cancelAnimationFrame(frame)
+
+    return () => {
+      cancelled = true
+      cancelAnimationFrame(frame)
+    }
   }, [pathname, hash])
 
   return null

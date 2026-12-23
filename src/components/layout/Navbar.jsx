@@ -5,6 +5,7 @@ import { navLinks } from '../../data/navigation'
 import Logo from '../ui/Logo'
 import Button from '../ui/Button'
 import SmartLink from '../ui/SmartLink'
+import { setScrollLocked } from '../../utils/smoothScroll'
 
 /* ------------------------------------------------------------------
    Desktop: mega menu panel
@@ -202,13 +203,13 @@ function Navbar() {
 
   // Lock page scroll while the mobile drawer is open + close on Escape
   useEffect(() => {
-    document.body.style.overflow = isMenuOpen ? 'hidden' : ''
+    setScrollLocked(isMenuOpen)
 
     const handleKey = (e) => e.key === 'Escape' && setIsMenuOpen(false)
     window.addEventListener('keydown', handleKey)
 
     return () => {
-      document.body.style.overflow = ''
+      setScrollLocked(false)
       window.removeEventListener('keydown', handleKey)
     }
   }, [isMenuOpen])

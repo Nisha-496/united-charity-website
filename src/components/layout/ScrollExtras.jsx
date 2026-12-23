@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { ArrowUp } from 'lucide-react'
+import { scrollToTarget } from '../../utils/smoothScroll'
 
 /**
  * Thin reading-progress bar at the top of the page and a
@@ -46,7 +47,7 @@ function ScrollExtras() {
 
       <button
         type="button"
-        onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+        onClick={() => scrollToTarget(0)}
         aria-label="Back to top"
         tabIndex={showTop ? 0 : -1}
         className={`fixed right-4 bottom-4 z-40 flex h-11 w-11 items-center justify-center rounded-full bg-ink text-white shadow-lift transition-all duration-500 ease-smooth hover:-translate-y-1 hover:bg-forest-800 md:right-6 md:bottom-6 ${
